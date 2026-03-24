@@ -1,0 +1,235 @@
+﻿@model ContactPage
+<div class="row mb-6 gy-6">
+    <div class="col-xl">
+        <div class="card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">İletişim Sayfası Düzenle</h5>
+            </div>
+            <div class="card-body">
+                <form method="post" asp-action="Edit" enctype="multipart/form-data">
+
+                    @Html.AntiForgeryToken()
+                    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                    @Html.HiddenFor(x => x.Id)
+                    @Html.HiddenFor(x => x.BannerImgUrl)
+                    @Html.HiddenFor(x => x.Ig1ImageUrl)
+                    @Html.HiddenFor(x => x.Ig2ImageUrl)
+                    @Html.HiddenFor(x => x.Ig3ImageUrl)
+                    @Html.HiddenFor(x => x.Ig4ImageUrl)
+                    @Html.HiddenFor(x => x.Ig5ImageUrl)
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Title"></label>
+                        <input type="text" class="form-control" asp-for="Title">
+                        <span asp-validation-for="Title" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="BannerImgUrl"></label>
+                        <input type="file" accept=".jpg,.jpeg,.png" class="form-control" asp-for="BannerImgUrl" name="mainImg">
+                        <span asp-validation-for="BannerImgUrl" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="BannerImgAlt"></label>
+                        <input type="text" class="form-control" asp-for="BannerImgAlt">
+                        <span asp-validation-for="BannerImgAlt" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="MapEmbedUrl"></label>
+                        <input type="text" class="form-control" asp-for="MapEmbedUrl">
+                        <span asp-validation-for="MapEmbedUrl" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="ContactTitle"></label>
+                        <input type="text" class="form-control" asp-for="ContactTitle">
+                        <span asp-validation-for="ContactTitle" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Message"></label>
+                        <textarea type="text" class="form-control" asp-for="Message"></textarea>
+                        <span asp-validation-for="Message" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Name"></label>
+                        <input type="text" class="form-control" asp-for="Name">
+                        <span asp-validation-for="Name" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Email"></label>
+                        <input type="email" class="form-control" asp-for="Email">
+                        <span asp-validation-for="Email" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Subject"></label>
+                        <input type="text" class="form-control" asp-for="Subject">
+                        <span asp-validation-for="Subject" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="ButtonTitle"></label>
+                        <textarea type="text" class="form-control" asp-for="ButtonTitle"></textarea>
+                        <span asp-validation-for="ButtonTitle" class="text-danger"></span>
+                    </div>
+
+             @*        <div class="mb-6">
+                        <label class="form-label" asp-for="ButtonUrl"></label>
+                        <input type="text" class="form-control" asp-for="ButtonUrl">
+                        <span asp-validation-for="ButtonUrl" class="text-danger"></span>
+                    </div>
+ *@
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="RightIconClass1"></label>
+                        <textarea type="text" class="form-control" asp-for="RightIconClass1"></textarea>
+                        <span asp-validation-for="RightIconClass1" class="text-danger"></span>
+                    </div>
+
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="RightAddress"></label>
+                        <textarea type="text" class="form-control" asp-for="RightAddress"></textarea>
+                        <span asp-validation-for="RightAddress" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="RightIconClass2"></label>
+                        <textarea type="text" class="form-control" asp-for="RightIconClass2"></textarea>
+                        <span asp-validation-for="RightIconClass2" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="RightPhone"></label>
+                        <textarea type="text" class="form-control" asp-for="RightPhone"></textarea>
+                        <span asp-validation-for="RightPhone" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="RightIconClass3"></label>
+                        <textarea type="text" class="form-control" asp-for="RightIconClass3"></textarea>
+                        <span asp-validation-for="RightIconClass3" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="RightEmail"></label>
+                        <textarea type="text" class="form-control" asp-for="RightEmail"></textarea>
+                        <span asp-validation-for="RightEmail" class="text-danger"></span>
+                    </div>
+
+                    @**@
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig1ImageUrl"></label>
+                        <input type="file" accept=".jpg,.jpeg,.png" class="form-control" asp-for="Ig1ImageUrl" name="Ig1Img">
+                        <span asp-validation-for="Ig1ImageUrl" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig1ImageAlt"></label>
+                        <textarea type="text" class="form-control" asp-for="Ig1ImageAlt"></textarea>
+                        <span asp-validation-for="Ig1ImageAlt" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig1IconClass"></label>
+                        <textarea type="text" class="form-control" asp-for="Ig1IconClass"></textarea>
+                        <span asp-validation-for="Ig1IconClass" class="text-danger"></span>
+                    </div>
+
+                    @**@
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig2ImageUrl"></label>
+                        <input type="file" accept=".jpg,.jpeg,.png" class="form-control" asp-for="Ig2ImageUrl" name="Ig2Img">
+                        <span asp-validation-for="Ig2ImageUrl" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig2ImageAlt"></label>
+                        <textarea type="text" class="form-control" asp-for="Ig2ImageAlt"></textarea>
+                        <span asp-validation-for="Ig2ImageAlt" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig2IconClass"></label>
+                        <textarea type="text" class="form-control" asp-for="Ig2IconClass"></textarea>
+                        <span asp-validation-for="Ig2IconClass" class="text-danger"></span>
+                    </div>
+
+                    @**@
+
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig3ImageUrl"></label>
+                        <input type="file" accept=".jpg,.jpeg,.png" class="form-control" asp-for="Ig3ImageUrl" name="Ig3Img">
+                        <span asp-validation-for="Ig3ImageUrl" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig3ImageAlt"></label>
+                        <textarea type="text" class="form-control" asp-for="Ig3ImageAlt"></textarea>
+                        <span asp-validation-for="Ig3ImageAlt" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig3IconClass"></label>
+                        <textarea type="text" class="form-control" asp-for="Ig3IconClass"></textarea>
+                        <span asp-validation-for="Ig3IconClass" class="text-danger"></span>
+                    </div>
+
+                    @**@
+
+                    @**@
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig4ImageUrl"></label>
+                        <input type="file" accept=".jpg,.jpeg,.png" class="form-control" asp-for="Ig4ImageUrl" name="Ig4Img">
+                        <span asp-validation-for="Ig4ImageUrl" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig4ImageAlt"></label>
+                        <textarea type="text" class="form-control" asp-for="Ig4ImageAlt"></textarea>
+                        <span asp-validation-for="Ig4ImageAlt" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig4IconClass"></label>
+                        <textarea type="text" class="form-control" asp-for="Ig4IconClass"></textarea>
+                        <span asp-validation-for="Ig4IconClass" class="text-danger"></span>
+                    </div>
+
+                    @**@
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig5ImageUrl"></label>
+                        <input type="file" accept=".jpg,.jpeg,.png" class="form-control" asp-for="Ig5ImageUrl" name="Ig5Img">
+                        <span asp-validation-for="Ig5ImageUrl" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig5ImageAlt"></label>
+                        <textarea type="text" class="form-control" asp-for="Ig5ImageAlt"></textarea>
+                        <span asp-validation-for="Ig5ImageAlt" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig5IconClass"></label>
+                        <textarea type="text" class="form-control" asp-for="Ig5IconClass"></textarea>
+                        <span asp-validation-for="Ig5IconClass" class="text-danger"></span>
+                    </div>
+
+                    
+
+                    <button type="submit" class="btn btn-primary">Kaydet</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

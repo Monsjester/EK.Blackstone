@@ -1,0 +1,79 @@
+﻿@model AboutPage
+<div class="row mb-6 gy-6">
+    <div class="col-xl">
+        <div class="card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">Hakkımızda Sayfası</h5>
+            </div>
+            <div class="card-body">
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Title"></label>
+                        <input type="text" class="form-control" asp-for="Title" readonly>
+                    </div>
+                    
+                    <div class="mb-6">
+                    <img class="w-50" src="@Model.BannerImageUrl" />
+                    </div>
+            
+                <div class="mb-6">
+                    <label class="form-label" asp-for="BannerImageAlt"></label>
+                    <input type="text" class="form-control" asp-for="BannerImageAlt" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="AboutSecTitle"></label>
+                    <input type="text" class="form-control" asp-for="AboutSecTitle" readonly>
+                </div>
+
+                 <div class="mb-6">
+                    <label class="form-label" asp-for="AboutTitle"></label>
+                    <input type="text" class="form-control" asp-for="AboutTitle" readonly>
+                    </div>
+
+                     <div class="mb-6">
+                    <label class="form-label" asp-for="AboutDescription"></label>
+                    <textarea type="text" class="form-control" asp-for="AboutDescription" readonly></textarea>
+                    </div>
+
+                <div class="mb-6">
+                    <img class="w-50" src="@Model.AboutLeftImgUrl" />
+                </div>
+                <div class="mb-6">
+                    <label class="form-label" asp-for="AboutLeftImgAlt"></label>
+                    <input type="text" class="form-control" asp-for="AboutLeftImgAlt" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <img class="w-50" src="@Model.AboutRightImgUrl" />
+                </div>
+                <div class="mb-6">
+                    <label class="form-label" asp-for="AboutRightImgAlt"></label>
+                    <input type="text" class="form-control" asp-for="AboutRightImgAlt" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="AboutMainLeftTitle"></label>
+                    <input type="text" class="form-control" asp-for="AboutMainLeftTitle" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="AboutMainLeftDescription"></label>
+                    <textarea type="text" class="form-control" asp-for="AboutMainLeftDescription" readonly></textarea>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="AboutMainRightTitle"></label>
+                    <input type="text" class="form-control" asp-for="AboutMainRightTitle" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="AboutMainRightDescription"></label>
+                    <textarea type="text" class="form-control" asp-for="AboutMainRightDescription" readonly></textarea>
+                </div>
+                   
+                 
+                    <a class="btn btn-primary" asp-action="Edit">Düzenle</a>
+            </div>
+        </div>
+    </div>
+</div>

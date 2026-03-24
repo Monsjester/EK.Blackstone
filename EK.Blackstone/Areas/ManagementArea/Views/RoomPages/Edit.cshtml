@@ -1,0 +1,406 @@
+﻿@model RoomPage
+<div class="row mb-6 gy-6">
+    <div class="col-xl">
+        <div class="card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">Room Sayfası Düzenle</h5>
+            </div>
+            <div class="card-body">
+                <form method="post" asp-action="Edit" enctype="multipart/form-data">
+
+                    @Html.AntiForgeryToken()
+                    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                    @Html.HiddenFor(x => x.Id)
+                    @Html.HiddenFor(x => x.BannerImgUrl)
+                    @Html.HiddenFor(x => x.Offers1ImageUrl)
+                    @Html.HiddenFor(x => x.Offers2ImageUrl)
+                    @Html.HiddenFor(x => x.Offers3ImageUrl)
+                    @Html.HiddenFor(x => x.FRoom1ImageUrl)
+                    @Html.HiddenFor(x => x.FRoom2ImageUrl)
+                    @Html.HiddenFor(x => x.FRoom3ImageUrl)
+                    @Html.HiddenFor(x => x.FRoom4ImageUrl)
+                    @Html.HiddenFor(x => x.Ig1ImageUrl)
+                    @Html.HiddenFor(x => x.Ig2ImageUrl)
+                    @Html.HiddenFor(x => x.Ig3ImageUrl)
+                    @Html.HiddenFor(x => x.Ig4ImageUrl)
+                    @Html.HiddenFor(x => x.Ig5ImageUrl)
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Title"></label>
+                        <input type="text" class="form-control" asp-for="Title">
+                        <span asp-validation-for="Title" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="BannerImgUrl"></label>
+                        <input type="file" accept=".jpg,.jpeg,.png" class="form-control" asp-for="BannerImgUrl" name="mainImg">
+                        <span asp-validation-for="BannerImgUrl" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="BannerImgAlt"></label>
+                        <input type="text" class="form-control" asp-for="BannerImgAlt">
+                        <span asp-validation-for="BannerImgAlt" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="OffersSecTitle"></label>
+                        <input type="text" class="form-control" asp-for="OffersSecTitle">
+                        <span asp-validation-for="OffersSecTitle" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="OffersUpperTitle"></label>
+                        <input type="text" class="form-control" asp-for="OffersUpperTitle">
+                        <span asp-validation-for="OffersUpperTitle" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Offers1ImageUrl"></label>
+                        <input type="file" accept=".jpg,.jpeg,.png" class="form-control" asp-for="Offers1ImageUrl" name="O1Img">
+                        <span asp-validation-for="Offers1ImageUrl" class="text-danger"></span>
+                    </div>
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Offers1ImageAlt"></label>
+                        <input type="text" class="form-control" asp-for="Offers1ImageAlt">
+                        <span asp-validation-for="Offers1ImageAlt" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Offers1Title"></label>
+                        <input type="text" class="form-control" asp-for="Offers1Title">
+                        <span asp-validation-for="Offers1Title" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Offers1Description"></label>
+                        <input type="text" class="form-control" asp-for="Offers1Description">
+                        <span asp-validation-for="Offers1Description" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Offers1ButtonTitle"></label>
+                        <input type="text" class="form-control" asp-for="Offers1ButtonTitle">
+                        <span asp-validation-for="Offers1ButtonTitle" class="text-danger"></span>
+                    </div>
+
+                  @*   <div class="mb-6">
+                        <label class="form-label" asp-for="Offers1ButtonUrl"></label>
+                        <input type="text" class="form-control" asp-for="Offers1ButtonUrl">
+                        <span asp-validation-for="Offers1ButtonUrl" class="text-danger"></span>
+                    </div>
+ *@
+
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Offers2ImageUrl"></label>
+                        <input type="file" accept=".jpg,.jpeg,.png" class="form-control" asp-for="Offers2ImageUrl" name="O2Img">
+                        <span asp-validation-for="Offers2ImageUrl" class="text-danger"></span>
+                    </div>
+
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Offers2ImageAlt"></label>
+                        <input type="text" class="form-control" asp-for="Offers2ImageAlt">
+                        <span asp-validation-for="Offers2ImageAlt" class="text-danger"></span>
+                    </div>
+
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Offers2Title"></label>
+                        <input type="text" class="form-control" asp-for="Offers2Title">
+                        <span asp-validation-for="Offers2Title" class="text-danger"></span>
+                    </div>
+
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Offers2Description"></label>
+                        <input type="text" class="form-control" asp-for="Offers2Description">
+                        <span asp-validation-for="Offers2Description" class="text-danger"></span>
+                    </div>
+
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Offers2ButtonTitle"></label>
+                        <input type="text" class="form-control" asp-for="Offers2ButtonTitle">
+                        <span asp-validation-for="Offers2ButtonTitle" class="text-danger"></span>
+                    </div>
+
+
+               @*      <div class="mb-6">
+                        <label class="form-label" asp-for="Offers2ButtonUrl"></label>
+                        <input type="text" class="form-control" asp-for="Offers2ButtonUrl">
+                        <span asp-validation-for="Offers2ButtonUrl" class="text-danger"></span>
+                    </div>
+ *@
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Offers3ImageUrl"></label>
+                        <input type="file" accept=".jpg,.jpeg,.png" class="form-control" asp-for="Offers3ImageUrl" name="O3Img">
+                        <span asp-validation-for="Offers3ImageUrl" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Offers3ImageAlt"></label>
+                        <input type="text" class="form-control" asp-for="Offers3ImageAlt">
+                        <span asp-validation-for="Offers3ImageAlt" class="text-danger"></span>
+                    </div>
+
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Offers3Title"></label>
+                        <input type="text" class="form-control" asp-for="Offers3Title">
+                        <span asp-validation-for="Offers3Title" class="text-danger"></span>
+                    </div>
+
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Offers3Description"></label>
+                        <input type="text" class="form-control" asp-for="Offers3Description">
+                        <span asp-validation-for="Offers3Description" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Offers3ButtonTitle"></label>
+                        <input type="text" class="form-control" asp-for="Offers3ButtonTitle">
+                        <span asp-validation-for="Offers3ButtonTitle" class="text-danger"></span>
+                    </div>
+
+
+                @*     <div class="mb-6">
+                        <label class="form-label" asp-for="Offers3ButtonUrl"></label>
+                        <input type="text" class="form-control" asp-for="Offers3ButtonUrl">
+                        <span asp-validation-for="Offers3ButtonUrl" class="text-danger"></span>
+                    </div> *@
+
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="FeaturedSecTitle"></label>
+                        <input type="text" class="form-control" asp-for="FeaturedSecTitle">
+                        <span asp-validation-for="FeaturedSecTitle" class="text-danger"></span>
+                    </div>
+
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="FeaturedUpperTitle"></label>
+                        <input type="text" class="form-control" asp-for="FeaturedUpperTitle">
+                        <span asp-validation-for="FeaturedUpperTitle" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="FRoom1ImageUrl"></label>
+                        <input type="file" accept=".jpg,.jpeg,.png" class="form-control" asp-for="FRoom1ImageUrl" name="Room1Img">
+                        <span asp-validation-for="FRoom1ImageUrl" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="FRoom1ImageAlt"></label>
+                        <input type="text" class="form-control" asp-for="FRoom1ImageAlt">
+                        <span asp-validation-for="FRoom1ImageAlt" class="text-danger"></span>
+                    </div>
+
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Room1Title"></label>
+                        <input type="text" class="form-control" asp-for="Room1Title">
+                        <span asp-validation-for="Room1Title" class="text-danger"></span>
+                    </div>
+
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Room1Description"></label>
+                        <input type="text" class="form-control" asp-for="Room1Description">
+                        <span asp-validation-for="Room1Description" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="FRoom2ImageUrl"></label>
+                        <input type="file" accept=".jpg,.jpeg,.png" class="form-control" asp-for="FRoom2ImageUrl" name="Room2Img">
+                        <span asp-validation-for="FRoom2ImageUrl" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="FRoom2ImageAlt"></label>
+                        <input type="text" class="form-control" asp-for="FRoom2ImageAlt">
+                        <span asp-validation-for="FRoom2ImageAlt" class="text-danger"></span>
+                    </div>
+
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Room2Title"></label>
+                        <input type="text" class="form-control" asp-for="Room2Title">
+                        <span asp-validation-for="Room2Title" class="text-danger"></span>
+                    </div>
+
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Room2Description"></label>
+                        <input type="text" class="form-control" asp-for="Room2Description">
+                        <span asp-validation-for="Room2Description" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="FRoom3ImageUrl"></label>
+                        <input type="file" accept=".jpg,.jpeg,.png" class="form-control" asp-for="FRoom3ImageUrl" name="Room3Img">
+                        <span asp-validation-for="FRoom3ImageUrl" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="FRoom3ImageAlt"></label>
+                        <input type="text" class="form-control" asp-for="FRoom3ImageAlt">
+                        <span asp-validation-for="FRoom3ImageAlt" class="text-danger"></span>
+                    </div>
+
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Room3Title"></label>
+                        <input type="text" class="form-control" asp-for="Room3Title">
+                        <span asp-validation-for="Room3Title" class="text-danger"></span>
+                    </div>
+
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Room3Description"></label>
+                        <input type="text" class="form-control" asp-for="Room3Description">
+                        <span asp-validation-for="Room3Description" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="FRoom4ImageUrl"></label>
+                        <input type="file" accept=".jpg,.jpeg,.png" class="form-control" asp-for="FRoom4ImageUrl" name="Room4Img">
+                        <span asp-validation-for="FRoom4ImageUrl" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="FRoom4ImageAlt"></label>
+                        <input type="text" class="form-control" asp-for="FRoom4ImageAlt">
+                        <span asp-validation-for="FRoom4ImageAlt" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Room4Title"></label>
+                        <input type="text" class="form-control" asp-for="Room4Title">
+                        <span asp-validation-for="Room4Title" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Room4Description"></label>
+                        <input type="text" class="form-control" asp-for="Room4Description">
+                        <span asp-validation-for="Room4Description" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="QueryTitle"></label>
+                        <input type="text" class="form-control" asp-for="QueryTitle">
+                        <span asp-validation-for="QueryTitle" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="QueryButtonTitle"></label>
+                        <input type="text" class="form-control" asp-for="QueryButtonTitle">
+                        <span asp-validation-for="QueryButtonTitle" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="QueryButtonUrl"></label>
+                        <input type="text" class="form-control" asp-for="QueryButtonUrl">
+                        <span asp-validation-for="QueryButtonUrl" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig1ImageUrl"></label>
+                        <input type="file" accept=".jpg,.jpeg,.png" class="form-control" asp-for="Ig1ImageUrl" name="Ig1Img">
+                        <span asp-validation-for="Ig1ImageUrl" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig1ImageAlt"></label>
+                        <input type="text" class="form-control" asp-for="Ig1ImageAlt">
+                        <span asp-validation-for="Ig1ImageAlt" class="text-danger"></span>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig1IconClass"></label>
+                        <input type="text" class="form-control" asp-for="Ig1IconClass">
+                        <span asp-validation-for="Ig1IconClass" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig2ImageUrl"></label>
+                        <input type="file" accept=".jpg,.jpeg,.png" class="form-control" asp-for="Ig2ImageUrl" name="Ig2Img">
+                        <span asp-validation-for="Ig2ImageUrl" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig2ImageAlt"></label>
+                        <input type="text" class="form-control" asp-for="Ig2ImageAlt">
+                        <span asp-validation-for="Ig2ImageAlt" class="text-danger"></span>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig2IconClass"></label>
+                        <input type="text" class="form-control" asp-for="Ig2IconClass">
+                        <span asp-validation-for="Ig2IconClass" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig3ImageUrl"></label>
+                        <input type="file" accept=".jpg,.jpeg,.png" class="form-control" asp-for="Ig3ImageUrl" name="Ig3Img">
+                        <span asp-validation-for="Ig3ImageUrl" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig3ImageAlt"></label>
+                        <input type="text" class="form-control" asp-for="Ig3ImageAlt">
+                        <span asp-validation-for="Ig3ImageAlt" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig3IconClass"></label>
+                        <input type="text" class="form-control" asp-for="Ig3IconClass">
+                        <span asp-validation-for="Ig3IconClass" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig4ImageUrl"></label>
+                        <input type="file" accept=".jpg,.jpeg,.png" class="form-control" asp-for="Ig4ImageUrl" name="Ig4Img">
+                        <span asp-validation-for="Ig4ImageUrl" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig4ImageAlt"></label>
+                        <input type="text" class="form-control" asp-for="Ig4ImageAlt">
+                        <span asp-validation-for="Ig4ImageAlt" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig4IconClass"></label>
+                        <input type="text" class="form-control" asp-for="Ig4IconClass">
+                        <span asp-validation-for="Ig4IconClass" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig5ImageUrl"></label>
+                        <input type="file" accept=".jpg,.jpeg,.png" class="form-control" asp-for="Ig5ImageUrl" name="Ig5Img">
+                        <span asp-validation-for="Ig5ImageUrl" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig5ImageAlt"></label>
+                        <input type="text" class="form-control" asp-for="Ig5ImageAlt">
+                        <span asp-validation-for="Ig5ImageAlt" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Ig5IconClass"></label>
+                        <input type="text" class="form-control" asp-for="Ig5IconClass">
+                        <span asp-validation-for="Ig5IconClass" class="text-danger"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Kaydet</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

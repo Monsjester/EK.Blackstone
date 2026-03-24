@@ -1,0 +1,123 @@
+﻿@model BookPage
+<div class="row mb-6 gy-6">
+    <div class="col-xl">
+        <div class="card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">Randevu Sayfası Düzenle</h5>
+            </div>
+            <div class="card-body">
+                <form method="post" asp-action="Edit" enctype="multipart/form-data">
+
+                    @Html.AntiForgeryToken()
+                    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                    @Html.HiddenFor(x => x.Id)
+
+                    @*Left Skirts*@
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="LeftUpperTitle"></label>
+                        <input type="text" class="form-control" asp-for="LeftUpperTitle">
+                        <span asp-validation-for="LeftUpperTitle" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="LeftTitle"></label>
+                        <input type="text" class="form-control" asp-for="LeftTitle">
+                        <span asp-validation-for="LeftTitle" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Info1Title"></label>
+                        <input type="text" class="form-control" asp-for="Info1Title">
+                        <span asp-validation-for="Info1Title" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Info1Description"></label>
+                        <input type="text" class="form-control" asp-for="Info1Description">
+                        <span asp-validation-for="Info1Description" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Info2Title"></label>
+                        <input type="text" class="form-control" asp-for="Info2Title">
+                        <span asp-validation-for="Info2Title" class="text-danger"></span>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Info2Description"></label>
+                        <input type="text" class="form-control" asp-for="Info2Description">
+                        <span asp-validation-for="Info2Description" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Info3Title"></label>
+                        <input type="text" class="form-control" asp-for="Info3Title">
+                        <span asp-validation-for="Info3Title" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="Info3Description"></label>
+                        <input type="text" class="form-control" asp-for="Info3Description">
+                        <span asp-validation-for="Info3Description" class="text-danger"></span>
+                    </div>
+
+                    @*Right Skirts*@
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="RightUpperTitle"></label>
+                        <input type="text" class="form-control" asp-for="RightUpperTitle">
+                        <span asp-validation-for="RightUpperTitle" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="RightTitle"></label>
+                        <input type="text" class="form-control" asp-for="RightTitle">
+                        <span asp-validation-for="RightTitle" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="NameTitle"></label>
+                        <input type="text" class="form-control" asp-for="NameTitle">
+                        <span asp-validation-for="NameTitle" class="text-danger"></span>
+                    </div>
+
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="EmailTitle"></label>
+                        <input type="text" class="form-control" asp-for="EmailTitle">
+                        <span asp-validation-for="EmailTitle" class="text-danger"></span>
+                    </div>
+
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="DateTitle"></label>
+                        <input type="text" class="form-control" asp-for="DateTitle">
+                        <span asp-validation-for="DateTitle" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="MessageTitle"></label>
+                        <input type="text" class="form-control" asp-for="MessageTitle">
+                        <span asp-validation-for="MessageTitle" class="text-danger"></span>
+                    </div>
+
+
+                    <div class="mb-6">
+                        <label class="form-label" asp-for="ButtonTitle"></label>
+                        <input type="text" class="form-control" asp-for="ButtonTitle">
+                        <span asp-validation-for="ButtonTitle" class="text-danger"></span>
+                    </div>
+
+                     <div class="mb-6">
+                        <label class="form-label" asp-for="ButtonUrl"></label>
+                        <input type="text" class="form-control" asp-for="ButtonUrl">
+                        <span asp-validation-for="ButtonUrl" class="text-danger"></span>
+                    </div> 
+
+                    <button type="submit" class="btn btn-primary">Kaydet</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

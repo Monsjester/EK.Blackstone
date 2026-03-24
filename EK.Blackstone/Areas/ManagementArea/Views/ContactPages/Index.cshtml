@@ -1,0 +1,185 @@
+﻿@model ContactPage
+<div class="row mb-6 gy-6">
+    <div class="col-xl">
+        <div class="card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">İletişim Sayfası</h5>
+            </div>
+            <div class="card-body">
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Title"></label>
+                    <input type="text" class="form-control" asp-for="Title" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <img class="w-50" src="@Model.BannerImgUrl" />
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="BannerImgAlt"></label>
+                    <input type="text" class="form-control" asp-for="BannerImgAlt" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="MapEmbedUrl"></label>
+                    <input type="text" class="form-control" asp-for="MapEmbedUrl" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="ContactTitle"></label>
+                    <input type="text" class="form-control" asp-for="ContactTitle" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Message"></label>
+                    <textarea type="text" class="form-control" asp-for="Message" readonly></textarea>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Name"></label>
+                    <input type="text" class="form-control" asp-for="Name" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Email"></label>
+                    <input type="text" class="form-control" asp-for="Email" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Subject"></label>
+                    <input type="text" class="form-control" asp-for="Subject" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Subject"></label>
+                    <textarea type="text" class="form-control" asp-for="Subject" readonly></textarea>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="ButtonTitle"></label>
+                    <input type="text" class="form-control" asp-for="ButtonTitle" readonly>
+                </div>
+@* 
+                <div class="mb-6">
+                    <label class="form-label" asp-for="ButtonUrl"></label>
+                    <textarea type="text" class="form-control" asp-for="ButtonUrl" readonly></textarea>
+                </div> *@
+
+
+
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="RightIconClass1"></label>
+                    <input type="text" class="form-control" asp-for="RightIconClass1" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="RightAddress"></label>
+                    <textarea type="text" class="form-control" asp-for="RightAddress" readonly></textarea>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="RightIconClass2"></label>
+                    <input type="text" class="form-control" asp-for="RightIconClass2" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="RightPhone"></label>
+                    <textarea type="text" class="form-control" asp-for="RightPhone" readonly></textarea>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="RightIconClass3"></label>
+                    <input type="text" class="form-control" asp-for="RightIconClass3" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="RightEmail"></label>
+                    <textarea type="text" class="form-control" asp-for="RightEmail" readonly></textarea>
+                </div>
+
+                @**@
+
+                <div class="mb-6">
+                    <img class="w-50" src="@Model.Ig1ImageUrl" />
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Ig1ImageAlt"></label>
+                    <textarea type="text" class="form-control" asp-for="Ig1ImageAlt" readonly></textarea>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Ig1IconClass"></label>
+                    <input type="text" class="form-control" asp-for="Ig1IconClass" readonly>
+                </div>
+
+                @**@
+
+                <div class="mb-6">
+                    <img class="w-50" src="@Model.Ig2ImageUrl" />
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Ig2ImageAlt"></label>
+                    <input type="text" class="form-control" asp-for="Ig2ImageAlt" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Ig2IconClass"></label>
+                    <textarea type="text" class="form-control" asp-for="Ig2IconClass" readonly></textarea>
+                </div>
+
+                @**@
+
+                <div class="mb-6">
+                    <img class="w-50" src="@Model.Ig3ImageUrl" />
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Ig3ImageUrl"></label>
+                    <input type="text" class="form-control" asp-for="Ig3ImageUrl" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Ig3ImageUrl"></label>
+                    <textarea type="text" class="form-control" asp-for="Ig3ImageUrl" readonly></textarea>
+                </div>
+
+                @**@
+
+                <div class="mb-6">
+                    <img class="w-50" src="@Model.Ig4ImageUrl" />
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Ig4ImageUrl"></label>
+                    <input type="text" class="form-control" asp-for="Ig4ImageUrl" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Ig4ImageUrl"></label>
+                    <textarea type="text" class="form-control" asp-for="Ig4ImageUrl" readonly></textarea>
+                </div>
+
+                @**@
+
+                <div class="mb-6">
+                    <img class="w-50" src="@Model.Ig5ImageUrl" />
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Ig5ImageUrl"></label>
+                    <input type="text" class="form-control" asp-for="Ig5ImageUrl" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Ig5ImageUrl"></label>
+                    <textarea type="text" class="form-control" asp-for="Ig5ImageUrl" readonly></textarea>
+                </div>
+
+                <a class="btn btn-primary" asp-action="Edit">Düzenle</a>
+            </div>
+        </div>
+    </div>
+</div>

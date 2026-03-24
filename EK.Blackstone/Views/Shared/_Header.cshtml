@@ -1,0 +1,47 @@
+﻿@{
+    string? controllerName = this.ViewContext.RouteData.Values["controller"]?.ToString();
+    string? actionName = this.ViewContext.RouteData.Values["action"]?.ToString();    
+}
+    <!-- header-start -->
+<header>
+    <div class="header-area ">
+        <div id="sticky-header" class="main-header-area">
+            <div class="container-fluid p-0">
+                <div class="row align-items-center no-gutters">
+                    <div class="col-xl-5 col-lg-6">
+                        <div class="main-menu  d-none d-lg-block">
+                            <nav>
+                                <ul id="navigation">
+                                    <li><a asp-controller="Home" asp-action="Index" class="@(controllerName =="Home" && actionName=="Index" ? "active" :"")" >Home</a></li>
+                                    <li><a asp-controller="Home" asp-action="About" class="@(controllerName == "Home" && actionName == "About" ? "active" : "")">About</a></li>
+                                    <li><a asp-controller="Home" asp-action="Room" class="@(controllerName == "Home" && actionName == "Room" ? "active" : "")">Rooms</a></li>
+                                    <li><a asp-controller="Home" asp-action="Contact" class="@(controllerName == "Home" && actionName == "Contact" ? "active" : "")">Contact</a></li>
+                                    <li><a asp-controller="Home" asp-action="Book" class="@(controllerName == "Home" && actionName == "Book" ? "active" : "")">Book</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                    <div class="col-xl-2 col-lg-2">
+                        <div class="logo-img">
+                            <a asp-controller="Home" asp-action="Index">
+                                <img src="~/assets/img/logo.png" alt="">
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-xl-5 col-lg-4 d-none d-lg-block">
+                        <div class="book_room">
+                          
+                            <div class="book_btn d-none d-lg-block">
+                                <a asp-controller="Home" asp-action="Book">Book A Room</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="mobile_menu d-block d-lg-none"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+<!-- header-end -->

@@ -1,0 +1,179 @@
+﻿@model HomePage
+@using EK.Blackstone.Models.Entities
+@using EK.Blackstone.Utils
+@{
+    var actionDisplayName = DisplayNameHelper.GetActionDisplayName(ViewContext);
+    ViewData["Title"] = actionDisplayName;
+}
+
+
+<!-- banner_area_start -->
+<div class="slider_area">
+    <div class="single_slider d-flex align-items-center justify-content-center slider_bg_2" style="background-image:url('@Url.Content(Model.BannerImgUrl)')">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-12">
+                    <div class="slider_text text-center">
+                        <h3>@Model.Title</h3>
+                        <p>@Model.Description</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- banner_area_end -->
+<!-- about_area_start -->
+<div class="about_area">
+    <div class="container">
+        <div class="row">
+            <div class="col-xl-5 col-lg-5">
+                <div class="about_info">
+                    <div class="section_title mb-20px">
+                        <h3>
+                            @Model.AboutTitle
+                        </h3>
+                    </div>
+                    <p>
+                        @Model.AboutDescription
+                    </p>
+                    <a asp-controller="Home" asp-action="About" class="line-button">Daha Fazlası</a>
+                </div>
+            </div>
+            <div class="col-xl-7 col-lg-7">
+                <div class="about_thumb d-flex">
+                    <div class="img_1">
+                        <img src=" @Model.AboutLefImgUrl" alt="">
+                    </div>
+                    <div class="img_2">
+                        <img src="@Model.AboutRighImgUrl" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- about_area_end -->
+
+<!-- video_area_start -->
+<div class="video_area video_bg overlay" style="background-image:url('@Url.Content(Model.UAImg)')">
+
+    <div class="video_area_inner text-center">
+        <span>@Model.UAUpperTitle</span>
+        <h3>
+            @Model.UAUnderTitle
+        </h3>
+    </div>
+</div>
+<!-- video_area_end -->
+<!-- about_area_start -->
+<div class="about_area">
+    <div class="container">
+        <div class="row">
+            <div class="col-xl-7 col-lg-7">
+                <div class="about_thumb2 d-flex">
+                    <div class="img_1">
+                        <img src="@Model.FoodLefImgUrl" alt="">
+                    </div>
+                    <div class="img_2">
+                        <img src="@Model.FoodRighImgUrl" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="col-xl-5 col-lg-5">
+                <div class="about_info">
+                    <div class="section_title mb-20px">
+                        <span>@Model.FoodSecTitle</span>
+                        <h3>
+                            @Model.FoodTitle
+                        </h3>
+                    </div>
+                    <p>
+                        @Model.FoodDescription
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- about_area_end -->
+<!-- features_room_startt -->
+<div class="features_room">
+    <div class="container">
+        <div class="row">
+            <div class="col-xl-12">
+                <div class="section_title text-center mb-100">
+                    <span>@Model.RoomSecTitle</span>
+                    <h3>@Model.RoomTitle</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="rooms_here">
+        <div class="single_rooms">
+            <div class="room_thumb">
+                <img src="@Model.R1ImgUrl" alt="">
+                <div class="room_heading d-flex justify-content-between align-items-center">
+                    <div class="room_heading_inner">
+                        <span>@Model.R1Price</span>
+                        <h3>@Model.R1Title</h3>
+                        <a asp-controller="Home" asp-action="Book" class="btn btn-primary">Book Now</a>
+                    </div>
+                   
+                </div>
+            </div>
+        </div>
+        <div class="single_rooms">
+            <div class="room_thumb">
+                <img src="@Model.R2ImgUrl" alt="">
+                <div class="room_heading d-flex justify-content-between align-items-center">
+                    <div class="room_heading_inner">
+                        <span>@Model.R2Price</span>
+                        <h3>@Model.R2Title</h3>
+                        <a asp-controller="Home" asp-action="Book" class="btn btn-primary">Book Now</a>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+        <div class="single_rooms">
+            <div class="room_thumb">
+                <img src="@Model.R3ImgUrl" alt="">
+                <div class="room_heading d-flex justify-content-between align-items-center">
+                    <div class="room_heading_inner">
+                        <span>@Model.R3Price</span>
+                        <h3>@Model.R3Title</h3>
+                        <a asp-controller="Home" asp-action="Book" class="btn btn-primary">Book Now</a>
+                    </div>
+                   
+                </div>
+            </div>
+        </div>
+        <div class="single_rooms">
+            <div class="room_thumb">
+                <img src="@Model.R4ImgUrl" alt="">
+                <div class="room_heading d-flex justify-content-between align-items-center">
+                    <div class="room_heading_inner">
+                        <span>@Model.R4Price</span>
+                        <h3>@Model.R4Title</h3>
+                        <a asp-controller="Home" asp-action="Book" class="btn btn-primary">Book Now</a>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- features_room_end -->
+<div class="">
+    <div class="container">
+        <div class="row">
+            <div class="col-xl-10 offset-xl-1 col-md-12">
+               
+            </div>
+        </div>
+    </div>
+</div>
+
+

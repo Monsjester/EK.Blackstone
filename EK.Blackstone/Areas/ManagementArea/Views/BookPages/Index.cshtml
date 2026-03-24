@@ -1,0 +1,93 @@
+﻿@model BookPage
+<div class="row mb-6 gy-6">
+    <div class="col-xl">
+        <div class="card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">Randevu Sayfası</h5>
+            </div>
+            <div class="card-body">
+                <div class="mb-6">
+
+                @* Left Skirts*@
+
+                    <label class="form-label" asp-for="LeftUpperTitle"></label>
+                    <input type="text" class="form-control" asp-for="LeftUpperTitle" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="LeftTitle"></label>
+                    <input type="text" class="form-control" asp-for="LeftTitle" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Info1Title"></label>
+                    <input type="text" class="form-control" asp-for="Info1Title" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Info1Description"></label>
+                    <input type="text" class="form-control" asp-for="Info1Description" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Info2Title"></label>
+                    <textarea type="text" class="form-control" asp-for="Info2Title" readonly></textarea>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Info2Description"></label>
+                    <input type="text" class="form-control" asp-for="Info2Description" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Info2Description"></label>
+                    <input type="text" class="form-control" asp-for="Info2Description" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Info3Title"></label>
+                    <input type="text" class="form-control" asp-for="Info3Title" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="Info3Description"></label>
+                    <textarea type="text" class="form-control" asp-for="Info3Description" readonly></textarea>
+                </div>
+                
+                @*Right Skirts*@
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="RightUpperTitle"></label>
+                    <input type="text" class="form-control" asp-for="RightUpperTitle" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="RightTitle"></label>
+                    <textarea type="text" class="form-control" asp-for="RightTitle" readonly></textarea>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="NameTitle"></label>
+                    <input type="text" class="form-control" asp-for="NameTitle" readonly>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="EmailTitle"></label>
+                    <textarea type="text" class="form-control" asp-for="EmailTitle" readonly></textarea>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="DateTitle"></label>
+                    <textarea type="text" class="form-control" asp-for="DateTitle" readonly></textarea>
+                </div>
+
+                <div class="mb-6">
+                    <label class="form-label" asp-for="MessageTitle"></label>
+                    <input type="text" class="form-control" asp-for="MessageTitle" readonly>
+                </div>
+
+                <a class="btn btn-primary" asp-action="Edit">Düzenle</a>
+            </div>
+        </div>
+    </div>
+</div>
